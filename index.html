@@ -59,7 +59,6 @@
       margin: 0 auto;
     }
 
-    /* Header */
     header {
       position: sticky;
       top: 0;
@@ -127,7 +126,6 @@
       background: rgba(20, 210, 155, 0.14);
     }
 
-    /* Hero */
     .hero {
       padding: 36px 0 26px;
     }
@@ -230,7 +228,6 @@
       color: var(--muted);
     }
 
-    /* Sections */
     .section {
       padding: 28px 0;
     }
@@ -273,7 +270,6 @@
       border-color: var(--accent);
     }
 
-    /* Products */
     .products-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -357,7 +353,6 @@
       color: var(--accent);
     }
 
-    /* Order Form */
     .order-box {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -435,7 +430,6 @@
       font-size: 1.05rem;
     }
 
-    /* Summary Card */
     .summary-card {
       background: rgba(6, 16, 23, 0.78);
       border: 1px solid var(--border);
@@ -500,7 +494,6 @@
       color: #fca5a5;
     }
 
-    /* About */
     .about-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -570,10 +563,10 @@
     <div class="container">
       <div class="hero-card">
         <div>
-          <span class="pill">توصيل متوفر + استلام من المحل</span>
+          <span class="pill">توصيل داخل سيدي بلعباس + استلام من المحل</span>
           <h1>كل ما يحتاجه هاتفك في مكان واحد مع ABDOU PHONE 22</h1>
           <p>
-            سماعات لاسلكية مختارة بعناية من hoco و itel و Anker Soundcore متوفرة مع خدمة التوصيل أو الاستلام المباشر من المحل في سيدي بلعباس — باب الضاية.
+            سماعات لاسلكية مختارة بعناية من hoco و itel و Anker Soundcore مع توصيل داخل سيدي بلعباس أو استلام مباشر من المحل في باب الضاية.
           </p>
           <div class="hero-actions">
             <a href="#products" class="btn-primary">تصفح المنتجات</a>
@@ -587,8 +580,8 @@
             <span>EW72 Lite • Buds 7 • A3PRO</span>
           </div>
           <div class="feat-box">
-            <strong>توصيل واستلام</strong>
-            <span>سيدي بلعباس — باب الضاية</span>
+            <strong>سيدي بلعباس فقط</strong>
+            <span>توصيل بلعباس أو استلام باب الضاية</span>
           </div>
           <div class="feat-box">
             <strong>طلب سهل وسريع</strong>
@@ -620,13 +613,13 @@
   <section id="order-section" class="section">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">تأكيد الطلب والتوصيل</h2>
+        <h2 class="section-title">تأكيد الطلب (سيدي بلعباس)</h2>
       </div>
 
       <div class="order-box">
         <div class="order-layout">
           <form id="orderForm" action="https://formsubmit.co/abdennourdjedidene417@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="طلب جديد من متجر ABDOU PHONE 22" />
+            <input type="hidden" name="_subject" value="طلب جديد من متجر ABDOU PHONE 22 - سيدي بلعباس" />
             <input type="hidden" name="_template" value="table" />
             <input type="hidden" name="_captcha" value="false" />
             <input type="hidden" id="productPriceField" name="السعر_للوحدة" value="2000 دج" />
@@ -657,10 +650,10 @@
               </div>
 
               <div class="form-group">
-                <label for="deliveryType">طريقة التوصيل أو الاستلام *</label>
+                <label for="deliveryType">طريقة التوصيل داخل سيدي بلعباس *</label>
                 <select id="deliveryType" name="طريقة_التوصيل" required>
                   <option value="توصيل داخل سيدي بلعباس" data-fee="300" selected>توصيل داخل سيدي بلعباس (300 دج)</option>
-                  <option value="توصيل خاص / باب الضاية" data-fee="400">توصيل خاص / حي محدد (400 دج)</option>
+                  <option value="توصيل باب الضاية / أحياء بلعباس" data-fee="400">توصيل باب الضاية / حي محدد (400 دج)</option>
                   <option value="استلام من المحل - باب الضاية" data-fee="0">استلام من المحل — باب الضاية (مجاني)</option>
                 </select>
               </div>
@@ -676,13 +669,13 @@
               </div>
 
               <div class="form-group full">
-                <label for="address">العنوان أو مكان التوصيل / الاستلام</label>
+                <label for="address">الحي أو العنوان في سيدي بلعباس</label>
                 <input type="text" id="address" name="العنوان" placeholder="مثال: باب الضاية، سيدي بلعباس..." />
               </div>
 
               <div class="form-group full">
                 <label for="notes">ملاحظات إضافية (اختياري)</label>
-                <textarea id="notes" name="ملاحظات" rows="2" placeholder="أي تفاصيل إضافية للطلب أو التوصيل..."></textarea>
+                <textarea id="notes" name="ملاحظات" rows="2" placeholder="أي تفاصيل إضافية للطلب أو الاستلام في سيدي بلعباس..."></textarea>
               </div>
 
               <div class="form-group full">
@@ -707,7 +700,7 @@
               <strong id="summaryQty">1</strong>
             </div>
             <div class="summary-row">
-              <span>التوصيل:</span>
+              <span>التوصيل (بلعباس):</span>
               <strong id="summaryDelivery">-</strong>
             </div>
             <div class="summary-total">
@@ -728,8 +721,8 @@
           <p>نقطة بيع إكسسوارات الهواتف والسماعات اللاسلكية المختارة بعناية في سيدي بلعباس.</p>
         </div>
         <div class="about-item">
-          <h3>التوصيل والموقع</h3>
-          <p>سيدي بلعباس — باب الضاية. نوفر التوصيل وكذلك الاستلام المباشر من المحل.</p>
+          <h3>سيدي بلعباس — باب الضاية</h3>
+          <p>التوصيل متوفر داخل سيدي بلعباس فقط، كما يمكنك الاستلام مباشرة من المحل في باب الضاية.</p>
         </div>
         <div class="about-item">
           <h3>التواصل المباشر</h3>
@@ -763,7 +756,7 @@
         tag: "سماعات لاسلكية",
         price: 2200,
         desc: "سماعات لاسلكية خفيفة ومريحة مع اتصال ثابت ومناسب للمكالمات والموسيقى.",
-        image: "Hoco EW72 ANC Earbuds with Touch Screen.jfif"
+        image: "Hoco EW72 ANC Earbuds with Touchscreen Display.jfif"
       },
       {
         id: "anker-a3pro",
@@ -903,7 +896,7 @@
 
         if (response.ok) {
           statusMsg.className = "status-msg success";
-          statusMsg.textContent = "تم إرسال طلبك بنجاح! سنتواصل معك قريباً لتأكيد التوصيل أو الاستلام في سيدي بلعباس — باب الضاية.";
+          statusMsg.textContent = "تم إرسال طلبك بنجاح! التوصيل داخل سيدي بلعباس أو الاستلام من باب الضاية، وسنتواصل معك قريباً.";
           orderForm.reset();
           currentQty = 1;
           populateSelect();
